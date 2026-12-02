@@ -90,6 +90,7 @@ button { font: inherit; color: inherit; }
 .work-row + .work-row { border-top:1px solid var(--line); }
 .image-button { padding:0; border:0; background:none; cursor:zoom-in; text-align:left; }
 .work-image img { width:100%; aspect-ratio:16/10; object-fit:cover; }
+.work-image-natural img { aspect-ratio:auto; }
 .work-meta, .pub-venue { margin:0 0 8px; color:var(--accent); font-size:.88rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
 .work-copy h3 { margin:0 0 13px; font-size:clamp(1.6rem,2.15vw,2.1rem); font-weight:600; line-height:1.12; letter-spacing:-.025em; }
 .work-copy > p:not(.work-meta):not(.authors):not(.work-links) { margin:0 0 14px; color:var(--ink-soft); font-size:1.12rem; }
@@ -97,12 +98,6 @@ button { font: inherit; color: inherit; }
 .work-links, .pub-links { display:flex; flex-wrap:wrap; gap:13px; align-items:center; margin:15px 0 0; color:var(--ink-soft); font-size:.95rem; }
 .work-links a, .pub-links a { font-weight:750; text-decoration:none; }
 
-/* Manuscript lead (text-only work row) */
-.manuscript-lead { align-self:start; padding:0; border:0; }
-.manuscript-lead p { margin:0; }
-.manuscript-journal { color:var(--ink); font-size:1.4rem; font-weight:700; letter-spacing:-.02em; }
-.manuscript-status { margin-top:9px !important; color:var(--accent); font-size:1.02rem; font-weight:700; }
-.manuscript-topic { margin-top:20px !important; max-width:280px; color:var(--ink-soft); font-size:1rem; line-height:1.5; }
 
 /* Publications */
 .publications-section { background:var(--paper); }
@@ -203,8 +198,6 @@ button { font: inherit; color: inherit; }
   .section { padding:56px 0; }
   .research-item { grid-template-columns:42px 1fr; gap:13px; }
   .work-row { grid-template-columns:1fr; gap:20px; padding:24px 0; }
-  .manuscript-lead { padding:0; }
-  .manuscript-topic { max-width:none; }
   .background-columns { grid-template-columns:1fr; gap:28px; }
   .background-columns > div + div { border-left:0; padding-left:0; }
   .recognition-section { padding-top:52px; padding-bottom:54px; }
